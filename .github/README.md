@@ -6,7 +6,7 @@
 
 ---
 
-> **Archived.** I'm not working on this fork anymore.
+> **Archived.** I only used this to build the app for myself, and I took my build off TestFlight in October 2026.
 
 This is my fork of [Kotoba](https://github.com/willhains/Kotoba) by Will Hains, an app for looking up words in the dictionary built into iOS and saving the ones you want to remember.
 
